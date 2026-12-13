@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting… · wasm-santasoft</title>
+  <script>
+    // GitHub Pages permalink bridge for Roq-compatible `link:` URLs.
+    // When a visitor opens a legacy permalink such as:
+    //   https://example.com/oracle-jdk17-alternatives/
+    // GitHub Pages serves this 404.html, which redirects to:
+    //   https://example.com/#/oracle-jdk17-alternatives/
+    //
+    // Set BASE_SEGMENTS = 0 for a custom domain or <user>.github.io root site.
+    // Set BASE_SEGMENTS = 1 if deployed under a project subpath like https://<user>.github.io/<repo>/.
+    (function () {
+      var BASE_SEGMENTS = 0;
+      var l = window.location;
+      var segments = l.pathname.split('/').filter(Boolean);
+      var basePath = '/' + segments.slice(0, BASE_SEGMENTS).join('/');
+      if (basePath !== '/') basePath += '/';
+      var routeSegments = segments.slice(BASE_SEGMENTS);
+
+      if (routeSegments.length > 0) {
+        var targetHash = '#/' + routeSegments.join('/') + '/';
+        l.replace(l.origin + basePath + targetHash);
+      } else {
+        l.replace(l.origin + basePath);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting to <a href="./">wasm-santasoft</a>…</p>
+</body>
+</html>

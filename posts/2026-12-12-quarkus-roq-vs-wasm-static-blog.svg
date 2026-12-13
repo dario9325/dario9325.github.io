@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#171b2d"/>
+      <stop offset="100%" stop-color="#1e1638"/>
+    </linearGradient>
+    <linearGradient id="roqGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4695eb"/>
+      <stop offset="100%" stop-color="#ff4b6e"/>
+    </linearGradient>
+    <linearGradient id="wasmGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c6df0"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background + subtle grid -->
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <g opacity="0.14" stroke="#94a3b8" stroke-width="1">
+    <path d="M0 70 H1200 M0 140 H1200 M0 210 H1200 M0 280 H1200 M0 350 H1200"/>
+    <path d="M150 0 V420 M300 0 V420 M450 0 V420 M600 0 V420 M750 0 V420 M900 0 V420 M1050 0 V420"/>
+  </g>
+
+  <!-- Left card: Quarkus Roq (Build-time SSG) -->
+  <rect x="64" y="64" width="448" height="236" rx="18" fill="#111827" stroke="url(#roqGrad)" stroke-width="2.5"/>
+  <rect x="92" y="92" width="142" height="28" rx="14" fill="#4695eb" fill-opacity="0.18" stroke="#4695eb" stroke-width="1.2"/>
+  <text x="163" y="111" text-anchor="middle" fill="#93c5fd" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">BUILD-TIME SSG</text>
+
+  <text x="92" y="162" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="700">Quarkus Roq</text>
+
+  <!-- Pipeline steps left -->
+  <rect x="92" y="190" width="96" height="44" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="140" y="217" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, Menlo, monospace" font-size="15">.md</text>
+  <path d="M196 212 H220" stroke="#4695eb" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M214 206 L222 212 L214 218" fill="none" stroke="#4695eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="228" y="190" width="114" height="44" rx="8" fill="#1e293b" stroke="#4695eb"/>
+  <text x="285" y="217" text-anchor="middle" fill="#93c5fd" font-family="ui-monospace, Menlo, monospace" font-size="14">Maven / CI</text>
+  <path d="M350 212 H374" stroke="#ff4b6e" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M368 206 L376 212 L368 218" fill="none" stroke="#ff4b6e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="382" y="190" width="102" height="44" rx="8" fill="#1e293b" stroke="#ff4b6e"/>
+  <text x="433" y="217" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, Menlo, monospace" font-size="14">HTML/CSS</text>
+
+  <text x="92" y="272" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="15">Native SEO · Themes · RSS · Pre-render</text>
+
+  <!-- Center VS badge -->
+  <circle cx="600" cy="182" r="38" fill="#171b2d" stroke="#64748b" stroke-width="2"/>
+  <text x="600" y="192" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, Menlo, monospace" font-size="26" font-weight="700">VS</text>
+
+  <!-- Right card: WebAssembly (Client-side Zero-Build) -->
+  <rect x="688" y="64" width="448" height="236" rx="18" fill="#111827" stroke="url(#wasmGrad)" stroke-width="2.5"/>
+  <rect x="716" y="92" width="164" height="28" rx="14" fill="#7c6df0" fill-opacity="0.2" stroke="#7c6df0" stroke-width="1.2"/>
+  <text x="798" y="111" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">CLIENT-SIDE WASM</text>
+
+  <text x="716" y="162" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="700">WebAssembly</text>
+
+  <!-- Pipeline steps right -->
+  <rect x="716" y="190" width="96" height="44" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="764" y="217" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, Menlo, monospace" font-size="15">.md</text>
+  <path d="M820 212 H844" stroke="#7c6df0" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M838 206 L846 212 L838 218" fill="none" stroke="#7c6df0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="852" y="190" width="114" height="44" rx="8" fill="#1e293b" stroke="#7c6df0"/>
+  <text x="909" y="217" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Menlo, monospace" font-size="14">.wasm 3KB</text>
+  <path d="M974 212 H998" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M992 206 L1000 212 L992 218" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="1006" y="190" width="102" height="44" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+  <text x="1057" y="217" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, Menlo, monospace" font-size="14">DOM Live</text>
+
+  <text x="716" y="272" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="15">Zero-build · Push &amp; Go · Browser</text>
+
+  <!-- Bottom shared target: GitHub Pages -->
+  <path d="M288 300 V346 H452" stroke="#475569" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+  <path d="M912 300 V346 H748" stroke="#475569" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+  <rect x="460" y="324" width="280" height="46" rx="23" fill="#0f172a" stroke="#64748b" stroke-width="1.8"/>
+  <text x="600" y="353" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, Menlo, monospace" font-size="17" font-weight="700">GitHub Pages Hosting</text>
+</svg>
