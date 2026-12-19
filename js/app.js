@@ -196,6 +196,10 @@ function renderHome(filterTag = null) {
         by the browser and converted to HTML on the fly by a parser written in <strong>WAT</strong>
         (<code>wasm/markdown.wasm</code>, ${(state.engine.stats.wasmBytes / 1024).toFixed(2)} KB).
       </p>
+      <p>
+        Explore the source code and try the WebAssembly setup on GitHub:
+        <a href="https://github.com/dario9325/dario9325.github.io/tree/docs-wasm" target="_blank" rel="noopener noreferrer">dario9325.github.io (docs-wasm)</a>.
+      </p>
     </section>
     ${tagBar}
     <section class="post-list">
